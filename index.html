@@ -126,6 +126,8 @@
 
 
 
+
+
     <section class="site-section border-bottom" id="projects-section">
       <div class="container">
         <div class="row mb-5 justify-content-center">
@@ -147,19 +149,22 @@
                The simulation generates random birthdays for a specified number of people and checks for matches. My partner and I created a Java program that tests and runs the simulation, seperated into two parts of the project.
                We created the classes and simulation first, practicing object-oriented programming. The second part was to create test cases for the simulation.
               </p>
+
               <p>
               This project is composed of multiple classes, including: Birthday, Experiment, Trial, and Simulator. Each class has it's own methods and attributes, and this was our first introduction to the Single Responsibility Principle.
               This program worked very similarly to a chain, where each class fed into the one after it, creating a linear dependency. We also created a Month Enum to represent the months of the year, as well as how many days were in each month.
               This was helpful for the Birthday class, and removed that responsibility from it, so that it could focus on the attributes of a birthday, rather than the attributes of a month. Birthday fed into Trial, which fed into Experiment, which fed into Simulator. 
               The Simulator class was the main class, and the only one we could run without testing. This is where the second portion of the project came in, where we created unit tests for each of the classes, ensuring that each class was functional and working as intended.
               </p>
+
               <p>
               As I mentioned before, this project was composed of four classes and an Enum.
-              The Birthday class was responsible for generating a random birthday, as well as overriding the 'equals' method so we could use it to compare two birthday objects.
+              The Birthday class was responsible for generating a random birthday, as well as overriding the "equals" method so we could use it to compare two birthday objects.
               The Trial class was responsible for generating a Birthday array, and checking for matches within said array. It also had a method that returned a boolean value, indicating whether or not there was a match within the array.
               The Experiment class was responsible for running a specified number of trials, and keeping track of how many trials had matches. It also had a method that returned the percentage of trials that had matches.
               Finally, the Simulator class was responsible for initializing the program and running the experiment. This handled the amount of birthdays, trials, and experiments that were run, and printed the results to the console.
               </p>
+
               <p>
               I worked with one other person, and this was our first project of the course, so we had some growing pains. Our main issue was the difference in schedules and availability, but we we able to work through it.
               The structure of the project was difficult to work with at first, and since this was our introduction to the structure behind object-oriented programming, we ended up leaning on each other a lot to complete the project.
@@ -178,7 +183,103 @@
       </div>
       
 
+
+
+
+    <section class="site-section border-bottom">
+      <div class="container">
+        <div class="row">
+
+          <div class="col-lg-6 mb-5" data-aos="fade-up">
+            <img src="images/prj3-elevator-uml.png" alt="Elevator Simulator UML Diagram" class="img-fluid">
+          </div>
+
+          <div class="col-lg-5 ml-auto" data-aos="fade-up" data-aos-delay="100">
+            <div class="mb-4">
+              <h3>Elevator Simulator</h3>
+
+              <p>
+                The Elevator Simulator project was a simulation of a specific elevator system, which was designed based on four different elevator structures. 
+                Each elevator structure had its own unique attributes and methods, but they all shared many of the same attributes, leading us to use Inheritance and Polymorphism heavily in our project.
+                The elevators interact with different floors and passengers, but their relationships, interactions, and elevator speeds are dependent on the elevator structure and purpose.
+              </p>
+
+              <p>
+                The Program simulates the behavior of four different elevators: the Standard Elevator, the Express Elevator, the Freight Elevator, and the Penthouse Elevator.
+                Because of the similarities between the elevators, we created an abstract Elevator class that held all the basic attributes and methods that make an elevator an elevator.
+                This was coupled with the Scheduler classes, which also used Inheritance heavily, following an abstract Scheduler class to define the shared attributes between a Simple and Complex Scheduler.
+                Other classes that were heavily used in this design were: Call, CallFileReader, Direction (Enum), Simulator, and SimulationPrinter. 
+              </p>
+
+              <p>
+                This Project had two main pillars, both stemming from pivotal abstract classes (Elevator and Scheduler).
+                Outside of these two classes and their subclasses, we had Call and CallFileReader working together to communicate with the Schedulers, which communicated with the Elevators.
+                Direction served as a simple guide for the Elevator classes to follow, and helped offset an unnecessary responsibility from the Elevator class.
+                Finally, Simulator and SimulationPrinter took all this information and created a simulation of this elevator system (and printed it).
+              </p>
+
+              <p>
+                I was responsible for the Elevator classes, ensuring that all the attributes were assigned to the correct elevators and prioritizing the foundation we lay that followed the Single Responsibility Principle.
+                In other words, I had to make sure to properly integrate and expand the abstract Elevator class in all the Elevator subclasses. This, as well as keeping the code as clean and legible as I could, which I achieved by keeping a similar structure between classes.
+                The methods in each elevator checked wether the elevator could run under certain circumstances, and I used the methods defined in Elevator to execute these calls without necessarily having to repeat the code, thanks to the execution being the same.
+              </p>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+
+
+
+        <section class="site-section border-bottom">
+      <div class="container">
+        <div class="row">
+
+          <div class="col-lg-6 mb-5" data-aos="fade-up">
+            <img src="images\prj4-rpg-partial-uml.png" alt="LOTR RPG Partial UML Diagram" class="img-fluid">
+          </div>
+
+          <div class="col-lg-5 ml-auto" data-aos="fade-up" data-aos-delay="100">
+            <div class="mb-4">
+              <h3>Lord of the Rings RPG Simulator</h3>
+
+              <p>
+                This project is a simulator of a "Lord of the Rings" based Role Playing Game. This has probably been the most complicated project I have been a part of, and it was a learning opportunity for myself and my team.
+                Our program took inspiration from the Lord of the Rings franchise, and turned it into a command line role playing game, with a playable character and other non-player characters that the user can have in their alliance.
+                The game is based on the decisions the user makes, as well as a certain level of randomness integrated to improve the enjoyment and possible replays for the user. The player can pick a character and name them, and this character faces a certain amount of random events.
+                Once the events are successfully completed, the game ends.
+              </p>
+
+              <p>
+                This project has a lot of moving components, with multiple different branches of the game falling under three different aspects: Characters, Items, and Events. Each of these three portions were defined by abstract classes, and the subclasses that expanded them. 
+                The Game class is the biggest part of this project, and the only one which can be ran by the user. It combines all of these moving pieces into a choice-based game, choosing the events and outcomes randomly for the player.
+              </p>
+
+              <p>
+                This project consists of around 20 classes and their test classes. They are all combined and ran by the Game class, but we used a lot of Inheritance and Polymorphism within the relationships between the classes in order to create a functional game that didn't overwhelm the user or the developers.
+                The Game class is definitely the largest class, and it holds the most responsibility, but we used a variety of Enums, abstract classes, and an Interface to compose this game. It's a very complex system, with many moving parts, which added to the randomness of the final product/
+              </p>
+
+              <p>
+                I was in charge of the Simulator class, as well as the Event classes. The Game class goes through a sequence of printed methods that prompts the user, and utilizes a Scanner object to take that input and plug it into these methods. It pulls from all the other classes in order to realize the prompt.
+                The Event classes were designed based on the Factory Pattern, with three different types of events: Interaction, ItemInteraction, and Battle. The battle was the most pivotal part of the game, as this is where a user can potentially lose the game. All of the other events still add to the end product, giving the player something to do with every turn.
+              </p>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+
     </section>
+
+
+
+
+
 
 
     <section class="site-section" id="contact-section" data-aos="fade">

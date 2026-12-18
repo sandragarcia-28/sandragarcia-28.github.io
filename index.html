@@ -56,7 +56,7 @@
         <div class="row align-items-center">
 
           <div class="col-6 col-xl-2">
-            <h1 class="mb-0 site-logo"><a href="#" class="h2 mb-0">Your Name</a></h1>
+            <h1 class="mb-0 site-logo"><a href="#" class="h2 mb-0">Sandra Garcia</a></h1>
           </div>
 
           <div class="col-12 col-md-10 d-none d-xl-block">
@@ -86,19 +86,32 @@
         <div class="row">
           <div class="col-lg-6 mb-5" data-aos="fade-up" data-aos-delay="">
 
-            <img src="" alt="Image of you of something fun" class="img-fluid">
+            <img src="C:\Users\sandy\OneDrive\COMP Classwork\COMP 305\Website\Images\comp-sci-logo-26-27.jpeg " alt="Logo I made for USD comp sci dept 26/27" class="img-fluid">
 
           </div>
           <div class="col-lg-5 ml-auto" data-aos="fade-up" data-aos-delay="100">
             <div class="mb-4">
+              <h2 class="section-title mb-3" data-aos="fade-up" data-aos-delay="">About Me</h2>
+              <h4 class="mb-4">Overview</h4>
               <p>
-               A bit About Me
+               I'm a third year computer science student at the University of San Diego. I am passionate about software development, but I am interested in pursuing a career in cybersecurity.
+               I am currently majoring in computer science with a concentration in cybersecurity, as well as minoring in leadership studies.
+               I find that this combination of technical and leadership skills will help me to be a well-rounded professional in the future, and it's a very enjoyable undergraduate experience.
+               Outside of the classroom, I am the manager of the First Generation Student Association (FGSA), as well as a Commuter Assistant (CA), where I connect with students, program events, and collaborate with campus partners to advocate for these identities.
+               In my personal life, I enjoy spending time with my friends, family, partner, and two dogs. I work both on and off campus, and I tend to my hollistic wellness through exercise, art, and good food!
+
               </p>
+              <h4 class="mb-4">My Professional Journey</h4>
               <p>
-                Professional info
-               </p>
-               <p>
-                Hobbies
+                I have been interested in computer science since I was in middle school, and I have had the opportunity to explore this interest through various classes. I have competed in some cybersecurity competitions before starting college,
+                and I have had the opportunity to participate in the ICPC competition this year. I have also taken classes in programming, data structures, and algorithms, giving me multiple opportunities to apply my skills.
+                I am eager to continue learning and growing in the field of computer science, and I am excited to see where my interests will take me in the future, including expanding my experience in the field of cybersecurity.
+              </p>
+              <h4 class="mb-4" data-aos="fade-up" data-aos-delay="">My Personal Life</h4>
+              <p>
+                I have a very well-rounded life outside of the classroom, and I take my personal and professional development seriously. I like to challenge myself to stay well-rounded, with a balanced interest in my academic pursuit, 
+                following the traditions within my culture, and maintaining my physical and mental health. These hobbies extend beyond my personal life, as I have had the pleasure of designing the USD Computer Science Department logo for the 2026-2027 academic year.
+                My support system is very important to me, and I am forever grateful for those who have stuck by me through my journey at USD, both my blood family and my chosen family.
                </p>
 
 
@@ -123,23 +136,36 @@
         <div class="row">
           <div class="col-lg-6 mb-5" data-aos="fade-up" data-aos-delay="">
           
-            <img src="" alt="Image of your project" class="img-fluid">
+            <img src="C:\Users\sandy\OneDrive\COMP Classwork\COMP 305\Website\Images\prj1-birthday-results.png" alt="Birthday Paradox Results" class="img-fluid">
           
           </div>
           <div class="col-lg-5 ml-auto" data-aos="fade-up" data-aos-delay="100">
             <div class="mb-4">
-              <h3>Project Title</h3>
+              <h3>Birthday Paradox</h3>
               <p>
-               Motivation of the project
+               This project is a simulation of the birthday paradox, which states that in a group of 23 people, there is a 50% chance that two people will share a birthday.
+               The simulation generates random birthdays for a specified number of people and checks for matches. My partner and I created a Java program that tests and runs the simulation, seperated into two parts of the project.
+               We created the classes and simulation first, practicing object-oriented programming. The second part was to create test cases for the simulation.
               </p>
               <p>
-              Functional requirements/what the project does
+              This project is composed of multiple classes, including: Birthday, Experiment, Trial, and Simulator. Each class has it's own methods and attributes, and this was our first introduction to the Single Responsibility Principle.
+              This program worked very similarly to a chain, where each class fed into the one after it, creating a linear dependency. We also created a Month Enum to represent the months of the year, as well as how many days were in each month.
+              This was helpful for the Birthday class, and removed that responsibility from it, so that it could focus on the attributes of a birthday, rather than the attributes of a month. Birthday fed into Trial, which fed into Experiment, which fed into Simulator. 
+              The Simulator class was the main class, and the only one we could run without testing. This is where the second portion of the project came in, where we created unit tests for each of the classes, ensuring that each class was functional and working as intended.
               </p>
               <p>
-              Project design
+              As I mentioned before, this project was composed of four classes and an Enum.
+              The Birthday class was responsible for generating a random birthday, as well as overriding the 'equals' method so we could use it to compare two birthday objects.
+              The Trial class was responsible for generating a Birthday array, and checking for matches within said array. It also had a method that returned a boolean value, indicating whether or not there was a match within the array.
+              The Experiment class was responsible for running a specified number of trials, and keeping track of how many trials had matches. It also had a method that returned the percentage of trials that had matches.
+              Finally, the Simulator class was responsible for initializing the program and running the experiment. This handled the amount of birthdays, trials, and experiments that were run, and printed the results to the console.
               </p>
               <p>
-              Implementation
+              I worked with one other person, and this was our first project of the course, so we had some growing pains. Our main issue was the difference in schedules and availability, but we we able to work through it.
+              The structure of the project was difficult to work with at first, and since this was our introduction to the structure behind object-oriented programming, we ended up leaning on each other a lot to complete the project.
+              We split the work somewhat evenly, with my main responsibilities being the implementation of the Trial and Simulator classes, as well as the unit tests for Trial and half of the tests for Experiment (due to the high amount of unit test cases needed to cover that class).
+              My partner was responsible for the implementation of the Birthday and Experiment classes, as well as making the Months Enum. He covered the tests for Birthday, and the other half of the tests for Experiment.
+              We often worked through issues together, and would often ask each other for advice, as well as making bigger design decisions together. Overall, this was a great introduction to object-oriented programming, as well as learning to use Github to communicate.
               </p>
 
 
@@ -171,14 +197,14 @@
           <div class="col-md-12 text-center">
             <p class="mb-0">
               <span class="icon-mail_outline d-block h4 text-primary"></span>
-              <span>email address</span>
+              <span>sandragarcia@sandiego.edu</span>
             </p>
           </div>
           
           <div class="col-md-12 text-center">
             <p class="mb-0">
               <span class="icon-graduation-cap d-block h4 text-primary"></span>
-              <a href="">Resume</a>
+              <a href="https://drive.google.com/file/d/1lTHXQ9FiYI7QFoW5pCkCc-IwK1mFP0MP/view?usp=sharing">Resume</a>
             </p>
           </div>
         </div>
